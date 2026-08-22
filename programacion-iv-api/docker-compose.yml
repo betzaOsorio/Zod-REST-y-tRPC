@@ -1,0 +1,20 @@
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: programacion4-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: db_betza_Zod_REST_tRPC
+      POSTGRES_USER: betzaOsorio
+      POSTGRES_PASSWORD: postgres
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

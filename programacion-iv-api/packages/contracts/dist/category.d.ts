@@ -1,0 +1,11 @@
+import { z } from 'zod';
+export declare const createCategorySchema: any;
+export type CreateCategory = z.infer<typeof createCategorySchema>;
+export declare const updateCategorySchema: any;
+export type UpdateCategory = z.infer<typeof updateCategorySchema>;
+export declare const categorySchema: any;
+export type Category = z.infer<typeof categorySchema>;
+export declare const listCategoriesSchema: any;
+export type ListCategories = z.infer<typeof listCategoriesSchema>;
+export declare const categoriesPageSchema: any;
+export type CategoriesPage = z.infer<typeof categoriesPageSchema>;

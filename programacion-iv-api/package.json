@@ -1,0 +1,20 @@
+{
+  "name": "programacion-iv-api",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web",
+    "packages/contracts"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev --workspace=@programacion/api",
+    "build:contracts": "npm run build --workspace=@programacion/contracts",
+    "build:api": "npm run build --workspace=@programacion/api",
+    "db:generate": "npm run db:generate --workspace=@programacion/api",
+    "db:migrate": "npm run db:migrate --workspace=@programacion/api",
+    "dev:web": "npm run dev --workspace=@programacion/web"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
